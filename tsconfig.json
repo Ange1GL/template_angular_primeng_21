@@ -13,7 +13,17 @@
     "experimentalDecorators": true,
     "importHelpers": true,
     "target": "ES2022",
-    "module": "preserve"
+    "module": "preserve",
+    "baseUrl": "./src", // La carpeta base para las importaciones absolutas
+    "paths": {
+      "@/*": [
+        "*"
+      ] // Un alias opcional para usar "@/" como acceso directo a "src/"
+    },
+    "typeRoots": [
+      "node_modules/@types",
+      "node_modules"
+    ]
   },
   "angularCompilerOptions": {
     "enableI18nLegacyMessageIdFormat": false,
